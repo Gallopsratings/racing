@@ -267,6 +267,35 @@ footer{margin:34px 0 40px;font-size:12px;color:var(--muted);border-top:1px solid
 .stats .stat:first-child{grid-column:1/-1}td,th{padding:8px 4px}table{font-size:12.5px}th{font-size:9px;letter-spacing:.03em}
 table.rt td.n,table.rt th:first-child{display:none}.bar2{min-width:32px}td:last-child,th:last-child{padding-right:10px}.brand span{font-size:17px}}
 
+/* today at a glance */
+.glance{background:linear-gradient(135deg,var(--green),var(--green2));color:#fff;border-radius:18px;padding:14px 16px;margin:4px 0 18px;box-shadow:var(--shadow)}
+.glance .gh{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 12px;align-items:baseline}
+.glance .gk{font-family:Georgia,serif;font-size:20px;color:var(--gold2)}.glance .gm{font-size:13px;opacity:.9}
+.gnext{display:grid;grid-template-columns:auto 1fr auto;gap:2px 10px;align-items:baseline;margin:12px 0 4px;padding:10px 12px;
+ border-radius:12px;background:rgba(255,255,255,.12);color:#fff;text-decoration:none}
+.gnext span{font-size:11px;text-transform:uppercase;letter-spacing:.08em;opacity:.8}.gnext b{font-size:16px}
+.gnext em{font-style:normal;font-weight:700;color:var(--gold2)}.gnext small{grid-column:1/-1;opacity:.85}
+.glance .gsub{font-size:11px;text-transform:uppercase;letter-spacing:.08em;opacity:.8;margin:10px 0 6px}
+.gpicks{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.gpk{display:flex;flex-direction:column;gap:2px;padding:9px 10px;border-radius:12px;background:rgba(255,255,255,.1);color:#fff;text-decoration:none;min-width:0}
+.gpk b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.gpk span{font-size:12px;opacity:.85}
+.gpk em{font-style:normal;font-family:Georgia,serif;font-size:22px;color:var(--gold2)}
+@media (max-width:560px){.gpicks{grid-template-columns:1fr}.gpk{flex-direction:row;align-items:center;justify-content:space-between}.gpk span{flex:1;margin:0 8px}}
+/* form figure chips */
+.fch{display:inline-flex;gap:2px;flex-wrap:wrap;vertical-align:middle}.fch i{font-style:normal;font-size:11px;font-weight:700;
+ min-width:15px;text-align:center;padding:1px 3px;border-radius:4px;background:var(--chip);color:var(--ink)}
+.fch .fc1{background:var(--gold);color:#1b1b1b}.fch .fc2{background:var(--green3);color:#fff}.fch .fcx{background:var(--lose);color:#fff}
+.fch .fsep{background:none;color:var(--muted);min-width:6px;padding:0}
+/* chart tooltips */
+.ctip{position:fixed;z-index:50;pointer-events:none;background:var(--ink);color:var(--bg);font-size:12px;padding:5px 8px;border-radius:8px;
+ box-shadow:var(--shadow);max-width:240px}.ctip[hidden]{display:none}[data-tip]{cursor:pointer}
+section.race{scroll-margin-top:72px}
+/* swipe hint */
+.swipehint{display:none;text-align:center;font-size:12px;color:var(--muted);margin:2px 0 8px}
+@media (max-width:700px){.swipehint{display:block}}
+/* gallops view */
+.gview{margin:8px 0;padding:9px 12px;border-left:3px solid var(--gold);background:var(--chip);border-radius:0 10px 10px 0;font-size:14px;line-height:1.45}
+.gview b{color:var(--green2)}.gview small{display:block;color:var(--muted);font-size:11px;margin-top:3px}
 /* place chance under the win % */
 .plc{display:block;font-size:11px;color:var(--muted);margin-top:3px;white-space:nowrap}
 tr.nr .plc{display:none}
@@ -311,6 +340,8 @@ align-items:center;justify-content:center;cursor:pointer;margin-left:6px;padding
 .h2c h3{margin:0 0 6px}.h2c .h2r{display:flex;justify-content:space-between;gap:8px;font-size:13px;padding:3px 0;border-bottom:1px solid var(--line)}
 input.search{width:100%;box-sizing:border-box;padding:10px 12px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:inherit;font:inherit;margin-bottom:8px}
 @media (max-width:560px){.h2in,.h2h{grid-template-columns:1fr}}
+.trkbox{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:10px}
+svg.trk{width:100%;max-width:360px;display:block;margin:0 auto}.trktags{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:6px}
 
 :root[data-theme=dark]{--bg:#0d1411;--card:#151f1a;--ink:#ece7dc;--muted:#9ba59f;--line:#25322b;
 --green:#0b2a20;--green2:#123a2b;--green3:#1a5a43;--chip:#22302a;--winbg:#173826;--win:#7fd3a1;--lose:#e39a8b;
