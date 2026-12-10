@@ -163,6 +163,7 @@
   <url><loc>https://gallopsratings.github.io/racing/2026-12-09/hexham.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/2026-12-09/index.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/2026-12-09/leicester.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/2026-12-10/chelmsford-aw.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/2026-12-10/index.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/2026-12-10/newcastle.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/2026-12-10/taunton.html</loc></url>
@@ -222,6 +223,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/10004401.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10004402.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10004404.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/10004405.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10004410.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10004412.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10004414.html</loc></url>
@@ -460,8 +462,10 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/10114601.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10114602.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10114603.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/10114605.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10114631.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10114635.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/10114783.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10114794.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10114796.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10114797.html</loc></url>
@@ -505,6 +509,8 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/10115557.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10115559.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10115560.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/10115574.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/10115575.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10115730.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10115731.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10115733.html</loc></url>
@@ -533,6 +539,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/10116206.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10116208.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10116209.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/10116278.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10116284.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10116285.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10116286.html</loc></url>
@@ -556,6 +563,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/10116816.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10116817.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10116818.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/10116955.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10117073.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10117084.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10117130.html</loc></url>
@@ -565,6 +573,10 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/10117143.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10117144.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/10117145.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/10117148.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/10117149.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/10117150.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/10117151.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/1207729.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/1332670.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/1354050.html</loc></url>
@@ -775,6 +787,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/3255826.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/3256810.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/3256833.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/3261279.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/3265150.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/3265336.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/3267425.html</loc></url>
@@ -1312,6 +1325,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/4273987.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/4273995.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/4274005.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/4274009.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/4274042.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/4274060.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/4274067.html</loc></url>
@@ -1411,6 +1425,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/4409374.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/4409381.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/4409382.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/4409383.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/4409393.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/4409429.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/4415418.html</loc></url>
@@ -1426,6 +1441,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/4431783.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/4438462.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/4438481.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/4438508.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/4438581.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/4445402.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/4449778.html</loc></url>
@@ -1533,6 +1549,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/4656833.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/4656925.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/4657059.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/4659069.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/4662594.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/4662596.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/4662602.html</loc></url>
@@ -1875,6 +1892,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/5003653.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/5003656.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/5005623.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/5005657.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/5007775.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/5007782.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/5007788.html</loc></url>
@@ -2124,6 +2142,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/5262428.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/5262480.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/5262498.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/5266417.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/5268403.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/5274480.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/5274481.html</loc></url>
@@ -2938,6 +2957,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/6079175.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/6087967.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/6087969.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/6087996.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/6092517.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/6092537.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/6092552.html</loc></url>
@@ -2950,6 +2970,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/6111533.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/6111534.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/6114837.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/6116430.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/6120966.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/6121065.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/6125751.html</loc></url>
@@ -3192,9 +3213,11 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/6604802.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/6604827.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/6604831.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/6604836.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/6604839.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/6604842.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/6609338.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/6609346.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/6609353.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/6609356.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/6609358.html</loc></url>
@@ -3516,6 +3539,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/7108265.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7108270.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7117368.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/7117370.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7117373.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7117374.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7117376.html</loc></url>
@@ -3578,6 +3602,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/7174472.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7178952.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7183165.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/7191397.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7191399.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7191405.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7191407.html</loc></url>
@@ -3623,6 +3648,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/7204896.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7204901.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7204931.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/7204952.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7204957.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7204958.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7204964.html</loc></url>
@@ -3865,6 +3891,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/7409413.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7409425.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7409473.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/7409480.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7409491.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7413935.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7413937.html</loc></url>
@@ -3952,6 +3979,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/7475604.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7475606.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7475609.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/7475654.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7475658.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7484075.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7484078.html</loc></url>
@@ -4203,6 +4231,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/7784909.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7784912.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7784920.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/7784921.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7784930.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7789360.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7789361.html</loc></url>
@@ -4229,6 +4258,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/7816037.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7816038.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7816040.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/7816041.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7816045.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7816065.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7830197.html</loc></url>
@@ -4334,6 +4364,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/7987992.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7988027.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7988029.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/7992519.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7992525.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7992528.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/7992530.html</loc></url>
@@ -4463,6 +4494,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/8148784.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/8148795.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/8148798.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/8157547.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/8157551.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/8157624.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/8157630.html</loc></url>
@@ -4790,6 +4822,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/8459473.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/8459474.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/8463835.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/8463836.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/8463840.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/8463841.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/8463844.html</loc></url>
@@ -4933,6 +4966,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/8674653.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/8674655.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/8678960.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/8678961.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/8678962.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/8683954.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/8683965.html</loc></url>
@@ -5379,7 +5413,9 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/9115910.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9115916.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9115921.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/9115922.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9119923.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/9120002.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9120004.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9125052.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9125058.html</loc></url>
@@ -5465,6 +5501,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/9212578.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9212580.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9212582.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/9212584.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9212585.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9212587.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9217563.html</loc></url>
@@ -5482,6 +5519,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/9222161.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9222208.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9222216.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/9222221.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9222227.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9222229.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9222230.html</loc></url>
@@ -5521,6 +5559,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/9258986.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9263863.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9263896.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/9268182.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9268183.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9268186.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9268196.html</loc></url>
@@ -5570,6 +5609,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/9317880.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9317887.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9317898.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/9317899.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9317900.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9317902.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9317904.html</loc></url>
@@ -5614,6 +5654,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/9364281.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9372904.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9372915.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/9377491.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9377500.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9377505.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9377508.html</loc></url>
@@ -5621,6 +5662,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/9377512.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9382611.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9382612.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/9382614.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9382616.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9382617.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9382622.html</loc></url>
@@ -5946,6 +5988,7 @@
   <url><loc>https://gallopsratings.github.io/racing/horse/9929098.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9933917.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9933978.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/horse/9933981.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9933983.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9933986.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/horse/9933987.html</loc></url>
@@ -6270,6 +6313,8 @@
   <url><loc>https://gallopsratings.github.io/racing/jockey/miss-gina-andrews.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/jockey/miss-heidi-palin.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/jockey/miss-imogen-mathias.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/jockey/miss-isobel-piercy.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/jockey/miss-jacintha-hynes.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/jockey/miss-jesika-rennie.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/jockey/miss-jess-stewart.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/jockey/miss-kayleigh-williams.html</loc></url>
@@ -6318,6 +6363,8 @@
   <url><loc>https://gallopsratings.github.io/racing/jockey/mr-j-j-murphy-knight.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/jockey/mr-j-w-hendrick.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/jockey/mr-jack-lander.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/jockey/mr-jack-loughnane.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/jockey/mr-jack-pipe.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/jockey/mr-jake-holman.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/jockey/mr-james-king.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/jockey/mr-jamie-neild.html</loc></url>
@@ -6810,6 +6857,7 @@
   <url><loc>https://gallopsratings.github.io/racing/trainer/olly-williams.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/trainer/owen-burrows.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/trainer/p-a-fahy.html</loc></url>
+  <url><loc>https://gallopsratings.github.io/racing/trainer/p-charalambous-j-clutterbuck.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/trainer/p-j-rothwell.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/trainer/paddy-butler.html</loc></url>
   <url><loc>https://gallopsratings.github.io/racing/trainer/padraig-roche.html</loc></url>
