@@ -1,0 +1,85 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>Gallops Selections - Gallops Ratings</title>
+<meta name="theme-color" content="#0f3d2e"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'> <circle cx='20' cy='20' r='19' fill='%230f3d2e'/><path d='M12 11v9a8 8 0 0 0 16 0v-9' fill='none' stroke='%23c9a24a' stroke-width='4.5' stroke-linecap='round'/></svg>">
+<meta name="description" content="Gallops Ratings for UK horse racing - every runner rated with win chances, fair odds, form and course records. Shared for fun, not betting advice.">
+<link rel="canonical" href="https://gallopsratings.github.io/racing/selections.html">
+<link rel="apple-touch-icon" href="icon-180.png"><link rel="manifest" href="site.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Gallops Ratings"><meta name="apple-mobile-web-app-capable" content="yes">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Gallops Ratings">
+<meta property="og:title" content="Gallops Selections - Gallops Ratings"><meta property="og:description" content="Gallops Ratings for UK horse racing - every runner rated with win chances, fair odds, form and course records. Shared for fun, not betting advice.">
+<meta property="og:url" content="https://gallopsratings.github.io/racing/selections.html"><meta property="og:image" content="https://gallopsratings.github.io/racing/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<script>try{var t=localStorage.getItem('gw_theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="stylesheet" href="style.css?v=200ec200"></head><body><div class="bar"><div class="wrap"><a class="brand" href="index.html"><svg class="logo" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="var(--green)" stroke="var(--gold)" stroke-width="1.5"/>
+<path d="M12 11v9a8 8 0 0 0 16 0v-9" fill="none" stroke="var(--gold)" stroke-width="4.2" stroke-linecap="round"/>
+<g fill="var(--green)"><circle cx="12" cy="14" r="0.9"/><circle cx="12.4" cy="19" r="0.9"/><circle cx="14.2" cy="23.6" r="0.9"/>
+<circle cx="28" cy="14" r="0.9"/><circle cx="27.6" cy="19" r="0.9"/><circle cx="25.8" cy="23.6" r="0.9"/></g></svg><span>Gallops Ratings</span></a><span class="sp"></span><a class="btn ghost srch" href="find.html" aria-label="Find a pick"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.6-4.6"/></svg></a><a class="btn" href="2026-12-12/index.html">Today</a><button class="thm" type="button" aria-label="Light or dark"></button></div></div><header class="hero"><div class="wrap"><div class="crumbs"><a href="index.html">Gallops Ratings</a> &rsaquo; Selections</div><div class="kicker">My picks</div><h1>Gallops Selections</h1><div class="sub">Three singles and one multiple a day - every pick tracked at the price when rated.</div></div></header><div class="wrap"><div class="kpis"><div class="kpi"><b>0/0</b><span>singles won</span></div><div class="kpi"><b class="up">+0.0</b><span>singles pts (-)</span></div><div class="kpi"><b>0/0</b><span>multiples won</span></div><div class="kpi"><b class="up">+0.0</b><span>multiple pts</span></div></div><p class="legend">My own picks: up to three singles a day and one multiple, 1 point each, settled at the price saved when the race was rated (bookmaker price, or the exchange price after commission where marked <i>exch</i>). Picks are only accepted if sent before the race. Not advice - just a record. 18+.</p><div id="pk" data-topic="gallops-picks-7ec1d3eabfc5"><button class="btn" id="pkopen">&#9998; Make picks</button><div id="pkui" hidden></div></div><script>
+(function(){var T=document.getElementById('pk').dataset.topic,box=document.getElementById('pkui'),R=[],S=[],M=[];
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function key(r){return r.t+'|'+r.c+'|'+r.h}
+function started(r){var n=new Date(),t=r.t.split(':');var d=new Date(r.d+'T'+('0'+t[0]).slice(-2)+':'+t[1]+':00');return d<=n}
+function draw(){var openS=[].slice.call(box.querySelectorAll('details.pkr[open] summary')).map(function(x){return x.textContent});var days=[...new Set(R.map(function(r){return r.d}))],day=box.dataset.day||days[0];box.dataset.day=day;
+ var rs=R.filter(function(r){return r.d===day&&!started(r)}),races={};rs.forEach(function(r){(races[r.t+' '+r.c]=races[r.t+' '+r.c]||[]).push(r)});
+ var h='<div class="also">'+days.map(function(d){var l=R.find(function(r){return r.d===d}).dl;return '<button class="chip'+(d===day?' on':'')+'" data-day="'+d+'">'+esc(l)+'</button>'}).join('')+'</div>';
+ h+='<p class="note">Singles: <b>'+S.length+'/3</b> &middot; Multiple legs: <b>'+M.length+'</b> (2-8, one race each)</p>';
+ h+=Object.keys(races).sort().map(function(k){return '<details class="pkr"><summary>'+esc(k)+'</summary>'+races[k].map(function(r){var kk=key(r);
+  return '<div class="pkrow"><span>'+esc(r.h)+' <small>'+r.p+'% #'+r.rk+'</small></span><button class="chip'+(S.indexOf(kk)>=0?' on':'')+'" data-s="'+esc(kk)+'">Single</button>'
+  +'<button class="chip'+(M.indexOf(kk)>=0?' on':'')+'" data-m="'+esc(kk)+'">Multi</button></div>'}).join('')+'</details>'}).join('')||'<p class="note">No races left to pick from on this day.</p>';
+ h+='<input id="pkpass" class="search" type="password" placeholder="Your passphrase" autocomplete="current-password">'
+  +'<button class="btn" id="pksend">Send picks for '+esc((R.find(function(r){return r.d===day})||{}).dl||'')+'</button><p class="note" id="pkmsg"></p>';
+ box.innerHTML=h;box.querySelectorAll('details.pkr').forEach(function(d){if(openS.indexOf(d.querySelector('summary').textContent)>=0)d.open=true});try{document.getElementById('pkpass').value=localStorage.getItem('gw_pass')||''}catch(e){}
+ box.querySelectorAll('[data-day]').forEach(function(b){b.onclick=function(){box.dataset.day=b.dataset.day;S=[];M=[];draw()}});
+ box.querySelectorAll('[data-s]').forEach(function(b){b.onclick=function(){var k=b.dataset.s,i=S.indexOf(k);if(i>=0)S.splice(i,1);else if(S.length<3)S.push(k);draw();keep()}});
+ box.querySelectorAll('[data-m]').forEach(function(b){b.onclick=function(){var k=b.dataset.m,i=M.indexOf(k);var race=k.split('|').slice(0,2).join('|');
+  if(i>=0)M.splice(i,1);else if(M.length<8){M=M.filter(function(x){return x.split('|').slice(0,2).join('|')!==race});M.push(k)}draw();keep()}});
+ document.getElementById('pksend').onclick=send}
+function keep(){/* keep open races open */}
+async function send(){var msg=document.getElementById('pkmsg'),pw=document.getElementById('pkpass').value;
+ if(!pw){msg.textContent='Type your passphrase first.';return}if(!S.length&&M.length<2){msg.textContent='Pick at least one single or a 2+ leg multiple.';return}
+ if(M.length===1){msg.textContent='A multiple needs at least 2 legs (or clear it).';return}
+ try{localStorage.setItem('gw_pass',pw)}catch(e){}
+ var day=box.dataset.day,sp=function(k){return k.split('|')},p=JSON.stringify({d:day,s:S.map(sp),m:M.map(sp)});
+ var buf=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(pw+'|'+p));
+ var sig=[...new Uint8Array(buf)].map(function(b){return b.toString(16).padStart(2,'0')}).join('');
+ msg.textContent='Sending...';
+ try{var r=await fetch('https://ntfy.sh/'+T,{method:'POST',body:JSON.stringify({p:p,sig:sig})});
+  msg.textContent=r.ok?'Sent at '+new Date().toLocaleTimeString('en-GB',{hour:'2-digit',minute:'2-digit'})+'. They appear here the next time the PC updates the site (within 15 minutes during racing).':'Not sent - try again.'}
+ catch(e){msg.textContent='Not sent - check your connection.'}}
+document.getElementById('pkopen').onclick=function(){box.hidden=!box.hidden;if(!box.hidden&&!R.length)
+ fetch('runners.json',{cache:'no-store'}).then(function(r){return r.json()}).then(function(d){R=d.filter(function(r){return !r.r});draw()})};
+})();</script><p class="note">No selections yet.</p><footer>Gallops Ratings - ratings made with the help of an AI model, for fun, and shared among friends. Not betting advice or tips.
+Prices shown are break-even odds worked out from each rating, not live prices.
+18+ only. Please gamble responsibly: <a href="https://www.begambleaware.org">BeGambleAware.org</a>.
+<br>Updated 12 Dec 2026 12:16</footer></div><nav class="tabbar" data-sw="sw.js"><a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1z"/></svg>Home</a><a href="2026-12-12/index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="2"/><path d="M3.5 10h17M8 3v4M16 3v4"/></svg>Today</a><a href="find.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M20 20l-4.6-4.6"/></svg>Search</a><a href="index.html#watch"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l2.6 5.4 5.9.8-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.8z"/></svg>Watchlist</a><a href="record.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Record</a></nav><script>
+(function(){
+var W={};try{W=JSON.parse(localStorage.getItem('gw_watch')||'{}')}catch(e){}
+function save(){try{localStorage.setItem('gw_watch',JSON.stringify(W))}catch(e){}}
+function paint(){document.querySelectorAll('.star').forEach(function(b){var on=!!W[b.dataset.k];b.classList.toggle('on',on);
+ b.textContent=on?'★':'☆';b.title=on?'On your watchlist - tap to remove':'Add to your watchlist'})}
+function bind(){document.querySelectorAll('.star:not([data-b])').forEach(function(b){b.dataset.b=1;
+ b.addEventListener('click',function(ev){ev.preventDefault();ev.stopPropagation();
+  if(W[b.dataset.k])delete W[b.dataset.k];else W[b.dataset.k]=b.dataset.n;save();paint();
+  if(window.gwWatchDraw)window.gwWatchDraw()})});paint()}
+window.GW={bind:bind,watch:function(){return W},remove:function(k){delete W[k];save();paint()}};bind();
+var th=document.querySelector('.thm');
+function dark(){var t=document.documentElement.dataset.theme;return t?t==='dark':matchMedia('(prefers-color-scheme: dark)').matches}
+function icon(){if(th)th.innerHTML=dark()?'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>':'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>'}
+if(th){icon();th.addEventListener('click',function(){var t=dark()?'light':'dark';document.documentElement.dataset.theme=t;
+ try{localStorage.setItem('gw_theme',t)}catch(e){}icon()})}
+var here=location.pathname.replace(/index\.html$/,'');
+document.querySelectorAll('.tabbar a').forEach(function(a){var p=new URL(a.href,location.href);
+ if(!p.hash&&p.pathname.replace(/index\.html$/,'')===here)a.classList.add('on')});
+if('serviceWorker' in navigator&&location.protocol==='https:'){var sw=document.querySelector('.tabbar').dataset.sw;
+ navigator.serviceWorker.register(sw).catch(function(){})}
+})();
+</script><script>(function(){var tip=null,timer=null;
+function text(el){while(el&&el!==document){if(el.getAttribute&&el.getAttribute('data-tip'))return el.getAttribute('data-tip');
+ if(el.querySelector){var t=el.querySelector(':scope>title');if(t&&el.tagName!=='svg')return t.textContent}
+ if(el.tagName==='svg'||el.tagName==='BODY')return null;el=el.parentNode}return null}
+function show(ev){var s=text(ev.target);if(!s){if(ev.type==='click'&&tip)tip.hidden=true;return}
+ if(!tip){tip=document.createElement('div');tip.className='ctip';document.body.appendChild(tip)}
+ tip.textContent=s;tip.hidden=false;var x=ev.clientX,y=ev.clientY;tip.style.left=Math.min(x+12,innerWidth-tip.offsetWidth-8)+'px';
+ tip.style.top=Math.max(8,y-tip.offsetHeight-12)+'px';clearTimeout(timer);timer=setTimeout(function(){tip.hidden=true},3500)}
+document.addEventListener('click',show);document.addEventListener('mousemove',function(ev){if(text(ev.target))show(ev);else if(tip)tip.hidden=true})})();</script></body></html>
